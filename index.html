@@ -1,1 +1,156 @@
 
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ZAXX X RAT</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;background:#070b18;color:#fff;
+ font-family:Arial,sans-serif;padding:18px;
+}
+header{
+ display:flex;align-items:center;justify-content:space-between;
+ padding:15px;background:#101a32;border:1px solid #174d85;
+ border-radius:16px;margin-bottom:20px;
+}
+.logo{font-size:21px;font-weight:bold;color:#00d9ff}
+.status{color:#00ee91;font-size:13px}
+h2{font-size:18px;margin:20px 0 12px}
+.panel{
+ background:#101a32;border:1px solid #243d69;
+ border-radius:16px;padding:16px;margin-bottom:17px;
+}
+.devices{
+ display:grid;grid-template-columns:repeat(2,1fr);gap:10px
+}
+.device{
+ background:#172542;border:1px solid #28558b;
+ padding:14px;border-radius:12px;text-align:center;
+}
+.device strong{display:block;margin-bottom:7px}
+.online{color:#00ed91;font-size:12px}
+.offline{color:#999;font-size:12px}
+.controls{
+ display:grid;grid-template-columns:repeat(2,1fr);gap:12px
+}
+.control{
+ background:linear-gradient(145deg,#172c53,#11172e);
+ border:1px solid #315a9b;border-radius:14px;
+ color:white;padding:18px 10px;text-align:center;
+ cursor:pointer;min-height:105px;
+}
+.control:active{transform:scale(.97)}
+.icon{font-size:30px;display:block;margin-bottom:9px}
+.control b{font-size:14px}
+.control small{display:block;color:#9db5db;margin-top:6px}
+button{font-family:inherit}
+.info{color:#9db5db;font-size:12px;line-height:1.6}
+footer{text-align:center;color:#7183a4;font-size:11px;padding:15px}
+#message{
+ display:none;background:#123b37;border:1px solid #00bd91;
+ padding:13px;border-radius:10px;margin-top:15px;
+ font-size:13px;line-height:1.5;
+}
+@media(max-width:360px){
+ body{padding:10px}
+ .devices,.controls{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<header>
+ <div>
+  <div class="logo">⚡ ZAXX X RAT</div>
+  <small>REMOTE CONTROL SYSTEM</small>
+ </div>
+ <div class="status">● ADMIN</div>
+</header>
+
+<div class="panel">
+ <h2>📱 Perangkat Saya</h2>
+ <div class="devices">
+  <div class="device">
+   <strong>HP Target 1</strong>
+   <span class="online">● Online</span>
+  </div>
+  <div class="device">
+   <strong>HP Target 2</strong>
+   <span class="offline">● Belum terhubung</span>
+  </div>
+ </div>
+ <p class="info">Ini adalah tampilan demo. Perangkat akan muncul setelah penautan dan persetujuan pemilik.</p>
+</div>
+
+<div class="panel">
+ <h2>⚡ MENU KONTROL</h2>
+ <div class="controls">
+
+  <button class="control" onclick="action('Kunci perangkat','Memerlukan izin Android resmi dan persetujuan pemilik.')">
+   <span class="icon">🔒</span>
+   <b>Kunci Perangkat</b>
+   <small>Lock Device</small>
+  </button>
+
+  <button class="control" onclick="action('Senter Berkedip','Kontrol flash hanya aktif setelah izin diberikan.')">
+   <span class="icon">🔦</span>
+   <b>Senter Berkedip</b>
+   <small>Flash Control</small>
+  </button>
+
+  <button class="control" onclick="action('Kamera Langsung','Kamera memerlukan persetujuan pemilik dan indikator aktif.')">
+   <span class="icon">📷</span>
+   <b>Kamera Langsung</b>
+   <small>Live Camera</small>
+  </button>
+
+  <button class="control" onclick="action('Kirim Gambar / Video','Media akan ditampilkan setelah diterima dan disetujui pengguna.')">
+   <span class="icon">🎬</span>
+   <b>Kirim Gambar / Video</b>
+   <small>Prank Mode</small>
+  </button>
+
+  <button class="control" onclick="action('Pesan di Layar','Fitur pesan demo untuk perangkat yang terhubung.')">
+   <span class="icon">💬</span>
+   <b>Pesan di Layar</b>
+   <small>Custom Message</small>
+  </button>
+
+  <button class="control" onclick="action('Riwayat Aktivitas','Riwayat akan tersedia setelah backend dibuat.')">
+   <span class="icon">📋</span>
+   <b>Riwayat Aktivitas</b>
+   <small>Activity Log</small>
+  </button>
+
+ </div>
+ <div id="message"></div>
+</div>
+
+<div class="panel">
+ <h2>⚙️ Pengaturan</h2>
+ <p class="info">
+  • Kelola perangkat tertaut<br>
+  • Kelola izin perangkat<br>
+  • Putuskan koneksi<br>
+  • Informasi aplikasi
+ </p>
+</div>
+
+<footer>
+ZAXX X RAT © 2026<br>
+Secure Multi-Device Dashboard
+</footer>
+
+<script>
+function action(title,description){
+ const box=document.getElementById('message');
+ box.style.display='block';
+ box.innerHTML='<b>'+title+'</b><br>'+description;
+}
+</script>
+</body>
+  </html>
+  
