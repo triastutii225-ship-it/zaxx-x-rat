@@ -80,7 +80,6 @@
     };
 
     const app = initializeApp(firebaseConfig);
-    alert("FIREBASE SCRIPT BERJALAN");
     const auth = getAuth(app);
 
     const form = document.getElementById("loginForm");
@@ -89,7 +88,6 @@
 
     form.addEventListener("submit", async (event) => {
       event.preventDefault();
-      alert("TOMBOL LOGIN TERDETEKSI");
       status.textContent = "Memeriksa akun...";
 
       try {
