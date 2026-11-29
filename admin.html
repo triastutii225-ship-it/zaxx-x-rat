@@ -97,7 +97,8 @@
           document.getElementById("password").value
         );
       } catch (error) {
-        status.textContent = "Login gagal. Periksa email dan password.";
+  console.error("Login error:", error);
+  status.textContent = "Login gagal: " + error.code;
       }
     });
 
