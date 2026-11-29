@@ -160,18 +160,31 @@ function startPrank() {
 
   box.style.display = 'block';
   box.innerHTML = `
-    <div style="text-align:center;padding:15px">
-      <div style="font-size:45px">🦠</div>
-      <h2>FAKE VIRUS ALERT</h2>
-      <p>SIMULASI PRANK</p>
-      <p style="color:#00ee91">
-        Perangkat kamu aman. Ini hanya animasi.
-      </p>
-      <button onclick="stopPrank()"
-        style="background:#dc2626;color:white;padding:12px;border:0;border-radius:8px">
-        STOP PRANK
-      </button>
-    </div>
+    <div style="
+  position:fixed;
+  inset:0;
+  width:100%;
+  height:100%;
+  background:#0756b8;
+  z-index:99999;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+">
+  <img
+    src="file_00000000c5c082119321c994162e93b0.png"
+    style="width:100%;height:100%;object-fit:contain"
+    alt="Simulasi layar error"
+  >
+
+  <button onclick="stopPrank()"
+    style="position:fixed;bottom:20px;right:20px;
+    z-index:100000;padding:14px 22px;
+    background:#dc2626;color:white;border:0;
+    border-radius:10px;font-weight:bold;">
+    STOP PRANK
+  </button>
+</div>
   `;
  }
 </script>
