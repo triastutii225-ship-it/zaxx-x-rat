@@ -149,6 +149,30 @@ function action(title,description){
  box.style.display='block';
  box.innerHTML='<b>'+title+'</b><br>'+description;
 }
+ function stopPrank() {
+  const box = document.getElementById('message');
+  box.style.display = 'none';
+}
+
+function startPrank() {
+  const box = document.getElementById('message');
+
+  box.style.display = 'block';
+  box.innerHTML = `
+    <div style="text-align:center;padding:15px">
+      <div style="font-size:45px">🦠</div>
+      <h2>FAKE VIRUS ALERT</h2>
+      <p>SIMULASI PRANK</p>
+      <p style="color:#00ee91">
+        Perangkat kamu aman. Ini hanya animasi.
+      </p>
+      <button onclick="stopPrank()"
+        style="background:#dc2626;color:white;padding:12px;border:0;border-radius:8px">
+        STOP PRANK
+      </button>
+    </div>
+  `;
+ }
 </script>
 </body>
   </html>
